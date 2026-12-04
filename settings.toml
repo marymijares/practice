@@ -16,7 +16,7 @@
 # Google Doc Link of your content.md file. This is optional. If you don't 
 # set this, it will default to the content.md file on Github. The Doc must
 # be public "Anyone with the link". To rebuild site, Actions > "Run workflow"
-content_url = ""
+content_url = "https://docs.google.com/document/d/1Ox_jlt-o3P6yPxyP0VL31RDG2yJR0164/edit"
 title = "Mood for Love Simply"
 tagline = "A sentence or two that sets up the story and makes the reader want to scroll."
 byline = "By Your Name"
