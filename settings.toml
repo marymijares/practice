@@ -52,14 +52,14 @@ screen_opacity = 0.00
 # Where the title sits: top-left, top-center, top-right, middle-left,
 # middle-center, middle-right, bottom-left, bottom-center, bottom-right.
 align = "middle-center"
-title_font = "FjallaOne"
+title_font = "Fjalla-One"
 title_size = "5.5rem"
 title_weight = 700
 title_color = "#000000"
 # Set to true when the title is already part of the image. The title stays in
 # the HTML for search engines and screen readers but is not displayed.
 hide_title = false
-tagline_font = "AverageSans"
+tagline_font = "Average-Sans"
 tagline_size = "1.5rem"
 tagline_color = "#ffffff"
 # Soft shadow behind the title text to lift it off the image.
