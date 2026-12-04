@@ -48,7 +48,7 @@ poster = ""
 background_position = "center"
 # A tinted layer between the image and the text, so the text stays readable.
 screen_color = "#000000"
-screen_opacity = 0.45
+screen_opacity = 0.00
 # Where the title sits: top-left, top-center, top-right, middle-left,
 # middle-center, middle-right, bottom-left, bottom-center, bottom-right.
 align = "middle-center"
