@@ -17,10 +17,10 @@
 # set this, it will default to the content.md file on Github. The Doc must
 # be public "Anyone with the link". To rebuild site, Actions > "Run workflow"
 content_url = "https://docs.google.com/document/d/1Ox_jlt-o3P6yPxyP0VL31RDG2yJR0164/edit"
-title = "Mood for Love Simply!"
-tagline = "A sentence or two that sets up the story and makes the reader want to scroll."
-byline = "By Your Name"
-date = ""
+title = "Are Coal Trains Coming to the Bay Area?"
+tagline = "A proposed West Oakland coal terminal is risking XYZ."
+byline = "Nichelle Wong, Qianshan Weng, Emily Tenorio Molina, Chandlor Henderson, Mary Mijares"
+date = "December 4, 2026"
 # Short summary used by search engines and social media previews.
 description = ""
 language = "en"
@@ -38,7 +38,7 @@ footer = ""
 # The full-screen image or video behind the title. Use a .jpg/.png for an
 # image or an .mp4 for a short, silent, looping video. Leave it empty for a
 # solid block of screen_color.
-background = ""
+background = "FFFFFF"
 # background = "hero.jpg"
 # background = "hero-loop.mp4"
 # Still image shown while a background video loads (strongly recommended for video).
@@ -52,14 +52,14 @@ screen_opacity = 0.45
 # Where the title sits: top-left, top-center, top-right, middle-left,
 # middle-center, middle-right, bottom-left, bottom-center, bottom-right.
 align = "middle-center"
-title_font = "Quattrocento"
+title_font = "Fjalla One"
 title_size = "5.5rem"
 title_weight = 700
-title_color = "#ffffff"
+title_color = "#000000"
 # Set to true when the title is already part of the image. The title stays in
 # the HTML for search engines and screen readers but is not displayed.
 hide_title = false
-tagline_font = "Fanwood Text"
+tagline_font = "Average Sans"
 tagline_size = "1.5rem"
 tagline_color = "#ffffff"
 # Soft shadow behind the title text to lift it off the image.
