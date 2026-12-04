@@ -84,8 +84,8 @@ audio_label_on = "Mute"
 fade_sound_after_scroll = true
 
 [text]
-font = "Fjalla One"
-heading_font = "Fjalla One"
+font = "Average"
+heading_font = "Average"
 # Small text: captions, byline, dateline, footer, and the text inside
 # timelines and story maps. Usually a sans-serif.
 secondary_font = "Average Sans"
