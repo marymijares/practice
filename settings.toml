@@ -52,14 +52,14 @@ screen_opacity = 0.00
 # Where the title sits: top-left, top-center, top-right, middle-left,
 # middle-center, middle-right, bottom-left, bottom-center, bottom-right.
 align = "middle-center"
-title_font = "Fjalla-One"
+title_font = "Fjalla One"
 title_size = "5.5rem"
 title_weight = 700
 title_color = "#000000"
 # Set to true when the title is already part of the image. The title stays in
 # the HTML for search engines and screen readers but is not displayed.
 hide_title = false
-tagline_font = "Average-Sans"
+tagline_font = "Average Sans"
 tagline_size = "1.5rem"
 tagline_color = "#ffffff"
 # Soft shadow behind the title text to lift it off the image.
@@ -84,11 +84,11 @@ audio_label_on = "Mute"
 fade_sound_after_scroll = true
 
 [text]
-font = "Fanwood Text"
-heading_font = "Quattrocento"
+font = "Fjalla One"
+heading_font = "Fjalla One"
 # Small text: captions, byline, dateline, footer, and the text inside
 # timelines and story maps. Usually a sans-serif.
-secondary_font = "Source Sans 3"
+secondary_font = "Average Sans"
 font_size = "1.3rem"
 line_height = 1.6
 color = "#1f1f1f"
