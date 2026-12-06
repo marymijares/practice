@@ -1,7 +1,5 @@
 This is Mary’s copy of the code. Here is where I am putting my ***story examples***.&nbsp;
 
-Even though you can’t change the fonts you can set titles
-
 ```
 embed: pullquote
 cite: Someone you interviewed
@@ -36,11 +34,9 @@ almost there.
 
 Some text and lines here
 
-&nbsp;
-
 ```html
 embed: drawpath
-source: 
+source: coal-train.svg
 alt: Route of train line
 dot: true
 caption: Follow the line as you scroll
