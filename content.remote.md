@@ -80,6 +80,13 @@ caption: Vox Pop: Environment
 
 This is Mary’s copy of the code. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. This is Mary’s copy of the code.&nbsp;
 
+```
+embed: pullquote
+cite: Jane Doe
+
+Very inspirational quote here please. 
+```
+
 **Environment & Climate**
 
 This is Mary’s copy of the code. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. This is Mary’s copy of the code.&nbsp;
