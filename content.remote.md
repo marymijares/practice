@@ -50,8 +50,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 <iframe src="https://timeline.knightlab.com/ng/embed/?src=at%3A%2F%2Fdid%3Aplc%3Abtidastezbktttrg2thdcrbq%2Fcom.knightlab.timeline%2Fmx1m3oegfx1o&plc=https%3A%2F%2Fplc.directory&resolver=https%3A%2F%2Fbsky.social" width="100%" height="650" frameborder="0" allowfullscreen></iframe>
 ```
 
-&nbsp;
-
 **Mini Videos&nbsp;**
 
 This is Mary’s copy of the code. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.&nbsp;
@@ -80,7 +78,7 @@ caption: Vox Pop: Environment
 
 This is Mary’s copy of the code. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. This is Mary’s copy of the code.&nbsp;
 
-```
+```html
 embed: pullquote
 cite: Jane Doe
 
