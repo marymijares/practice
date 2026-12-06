@@ -24,7 +24,6 @@ at: 15
 Moves first
 ---
 at: 50
-position: left
 
 halfway through
 ---
