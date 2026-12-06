@@ -11,17 +11,26 @@ A memorable sentence from your reporting, pulled out of the story so it stands o
 
 &nbsp;
 
+Video scrolly code here
+
 ```html
-embed: scrolly
-position: middle
-
+embed: scrollvideo
+source: coalstepper_optimized.mp4
+poster: 
+length: 5
 ---
-background:
-alt:
+at: 15
 
-**TEXT HERE PLEASE** 
+Moves first
+---
+at: 50
+position: left
 
+halfway through
+---
+at: 85
 
+almost there.
 ```
 
 &nbsp;
