@@ -64,18 +64,16 @@ caption: Vox pop mini videos
 
 ---
 embed: video
-source: <a href="https://www.youtube.com/watch?v=Zs_SnSESLgE&list=RDZs_SnSESLgE&start_radio=1"></a>
-caption: Coliseum
-
+source: <iframe width="560" height="315" src="https://www.youtube.com/embed/eelfrHtmk68?si=o7KTo6u6cTcwp9kY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+caption: Vox Pop: Health 
 ---
 embed: video
-source: <a href="https://www.youtube.com/watch?v=iwd8N6K-sLk&list=RDZs_SnSESLgE&index=2"></a>
-caption: Coliseum
-
+source: <iframe width="560" height="315" src="https://www.youtube.com/embed/iwd8N6K-sLk?si=SPTt5bO6tOXDBnh7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+caption: Vox Pop: Community 
 ---
 embed: video
-source: <a href="https://www.youtube.com/watch?v=eelfrHtmk68&list=RDZs_SnSESLgE&index=3"></a>
-caption: Coliseum
+source: <iframe width="560" height="315" src="https://www.youtube.com/embed/_ysomCGaZLw?si=OPrZcND661P8V3sr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+caption: Vox Pop: Environment
 ```
 
 &nbsp;
