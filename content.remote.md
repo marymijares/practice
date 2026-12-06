@@ -1,14 +1,27 @@
-Here is where I am putting my ***story examples***.&nbsp;
+This is Mary’s copy of the code. Here is where I am putting my ***story examples***.&nbsp;
 
 Even though you can’t change the fonts you can set titles
-
-Start writing your story here. Replace this paragraph with your own words. Everything you type in this file appears in the reading column below the opener, and the title, tagline and byline come from settings.toml.
 
 ```
 embed: pullquote
 cite: Someone you interviewed
 
 A memorable sentence from your reporting, pulled out of the story so it stands on its own.
+```
+
+&nbsp;
+
+```html
+embed: scrolly
+position: middle
+
+---
+background:
+alt:
+
+**TEXT HERE PLEASE** 
+
+
 ```
 
 &nbsp;
