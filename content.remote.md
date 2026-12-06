@@ -130,15 +130,22 @@ aspect: 3x2
 caption: The morning after, in pictures.
 
 ---
-image: yard-1.jpg
+image: banner drop-1 (3).jpg
 alt: The empty yard at dawn
-caption: Where the car had been parked.
-credit: Photo by Jane Doe
+caption: No Coal in Oakland
+credit: QW
 
 ---
-image: yard-2.jpg
+image: banner drop-5.jpg
 alt: A worker inspects the track
-caption: The first inspection.
+caption: No Coal in Oakland
+credit: QW
+
+---
+image: banner drop-6 (2).jpg
+alt: A worker inspects the track
+caption: No Coal in Oakland
+credit: QW
 ```
 
 &nbsp;
@@ -151,13 +158,13 @@ aspect: 3x2
 
 ---
 embed: image
-source: 1
+image: banner drop-1 (3).jpg
 alt: image1
 caption: image1
 
 ---
 embed: image
-source: 2
+image: banner drop-5.jpg
 alt: image1
 caption: image1
 ---
