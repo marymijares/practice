@@ -1,4 +1,4 @@
-This is Mary’s copy of the code. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+This is Mary’s copy of the code. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
 
 ```html
 embed: scrollvideo
@@ -18,8 +18,6 @@ at: 85
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 ```
-
-&nbsp;
 
 Some text and lines here
 
@@ -41,8 +39,6 @@ caption: Interview with the station manager.
 
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
-
-&nbsp;
 
 This is Mary’s copy of the code. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. This is Mary’s copy of the code.&nbsp;
 
@@ -67,8 +63,6 @@ caption: Interview with the station manager.
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
-&nbsp;
-
 **Health**
 
 This is Mary’s copy of the code. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. This is Mary’s copy of the code.&nbsp;
@@ -80,8 +74,6 @@ This is Mary’s copy of the code. Lorem ipsum dolor sit amet, consectetur adipi
 ```js
 <div style="min-height:419px" id="datawrapper-vis-7jOA1"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/7jOA1/embed.js" charset="utf-8" data-target="#datawrapper-vis-7jOA1"></script><noscript><img src="https://datawrapper.dwcdn.net/7jOA1/full.png" alt="Locator map" /></noscript></div>
 ```
-
-&nbsp;
 
 Ut enim ad minim veniam, quis nostrud exercitation. This is Mary’s copy of the code.&nbsp;
 
@@ -100,8 +92,6 @@ Ut enim ad minim veniam, quis nostrud exercitation. This is Mary’s copy of the
 ```js
 <div style="min-height:785px" id="datawrapper-vis-a1fZA"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/a1fZA/embed.js" charset="utf-8" data-target="#datawrapper-vis-a1fZA"></script><noscript><img src="https://datawrapper.dwcdn.net/a1fZA/full.png" alt="Departure from Average Temperatures in Celsius" /></noscript></div>
 ```
-
-&nbsp;
 
 A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing.&nbsp;
 
