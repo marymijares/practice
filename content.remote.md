@@ -54,7 +54,31 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 **Mini Videos&nbsp;**
 
-This is Mary’s copy of the code. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. This is Mary’s copy of the code.&nbsp;
+This is Mary’s copy of the code. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.&nbsp;
+
+```html
+embed: grid
+columns: 3
+aspect: 3x2
+caption: Vox pop mini videos
+
+---
+embed: video
+source: <a href="https://www.youtube.com/watch?v=Zs_SnSESLgE&list=RDZs_SnSESLgE&start_radio=1"></a>
+caption: Coliseum
+
+---
+embed: video
+source: <a href="https://www.youtube.com/watch?v=iwd8N6K-sLk&list=RDZs_SnSESLgE&index=2"></a>
+caption: Coliseum
+
+---
+embed: video
+source: <a href="https://www.youtube.com/watch?v=eelfrHtmk68&list=RDZs_SnSESLgE&index=3"></a>
+caption: Coliseum
+```
+
+&nbsp;
 
 ```
 size: text
