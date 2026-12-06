@@ -124,13 +124,68 @@ A code block like the one above is how you place a pull quote, photo, chart, vid
 
 **Photo Gallery&nbsp;**
 
+```html
+embed: slideshow
+aspect: 3x2
+caption: The morning after, in pictures.
+
+---
+image: yard-1.jpg
+alt: The empty yard at dawn
+caption: Where the car had been parked.
+credit: Photo by Jane Doe
+
+---
+image: yard-2.jpg
+alt: A worker inspects the track
+caption: The first inspection.
 ```
 
-size: text
-caption: Interview with the station manager.
+&nbsp;
 
-<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```html
+embed: grid
+columns: 3
+rows: 2
+aspect: 3x2
+
+---
+embed: image
+source: 1
+alt: image1
+caption: image1
+
+---
+embed: image
+source: 2
+alt: image1
+caption: image1
+---
+embed: image
+source: 3
+alt: image1
+caption: image1
+
+---
+embed: image
+source: 4
+alt: image1
+caption: image1
+
+---
+embed: image
+source: 5
+alt: image1
+caption: image1
+
+---
+embed: image
+source: 6
+alt: image1
+caption: image1
 ```
+
+&nbsp;
 
 &nbsp;
 
