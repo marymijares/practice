@@ -81,8 +81,9 @@ This is Mary’s copy of the code. Lorem ipsum dolor sit amet, consectetur adipi
 ```html
 embed: pullquote
 cite: Jane Doe
+style: border-top: 2px solid #0b5fa5; border-bottom: 2px solid #0b5fa5; padding: 1.5rem 0
 
-Very inspirational quote here please. 
+We never expected the train to leave on its own.
 ```
 
 **Environment & Climate**
