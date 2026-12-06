@@ -106,7 +106,6 @@ size: text
 &nbsp;
 
 ```js
-
 size: text
 ---
 <div style="min-height:586px" id="datawrapper-vis-StAYE"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/StAYE/embed.js" charset="utf-8" data-target="#datawrapper-vis-StAYE"></script><noscript><img src="https://datawrapper.dwcdn.net/StAYE/full.png" alt="Graph showing total net greenhouse gas emissions by fuel, sector and gas from 2015 to 2024. Coal is at 28%." /></noscript></div>
